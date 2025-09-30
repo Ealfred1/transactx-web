@@ -10,7 +10,7 @@
     v-bind="$attrs"
   >
     <div
-      class="pointer-events-none absolute z-0 -inset-px rounded-md opacity-0 transition duration-300 group-hover/spotlight:opacity-100"
+      class="pointer-events-none absolute z-0 -inset-px rounded-md opacity-0 transition duration-300 group-hover/spotlight:opacity-30"
       :style="{
         backgroundColor: color,
         maskImage: `radial-gradient(${radius}px circle at ${mouseX}px ${mouseY}px, white, transparent 80%)`

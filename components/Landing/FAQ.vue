@@ -8,7 +8,7 @@
           Frequently asked questions
         </h2>
         <div
-          class="grid pt-8 text-left border-t border-gray-200 md:gap-16  md:grid-cols-2"
+          class="grid pt-8 text-left border-t border-gray-200 md:gap-16 md:grid-cols-2"
         >
           <div>
             <div class="mb-10">

@@ -119,7 +119,7 @@
           >
             <!-- Popular Badge -->
             <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
-              <span class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+              <span class="bg-purple-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
                 ⭐ Most Popular
               </span>
             </div>
@@ -312,7 +312,7 @@
                 <span>Transaction Sync: <span class="font-semibold">Unlimited </span>per month</span>
               </li>
             </ul>
-          </div>
+          </CardSpotlight>
         </div>
       </div>
     </section>
