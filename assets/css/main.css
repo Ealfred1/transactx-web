@@ -18,3 +18,49 @@
 .tx-border-primary{
     border-color: #AB0B4B;
 }
+
+/* Background Ripple Effect Animations */
+@keyframes cell-ripple {
+  0% {
+    opacity: 0.6;
+    transform: scale(1);
+    background-color: #f8f9fa;
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+    background-color: #e5e7eb;
+  }
+  100% {
+    opacity: 0.6;
+    transform: scale(1);
+    background-color: #f8f9fa;
+  }
+}
+
+.animate-cell-ripple {
+  animation: cell-ripple var(--duration, 200ms) ease-out var(--delay, 0ms);
+  animation-fill-mode: none;
+}
+
+/* Mask utilities for ripple effect */
+.mask-radial-from-20% {
+  mask: radial-gradient(ellipse at center, transparent 20%, black 100%);
+}
+
+.mask-radial-at-top {
+  mask-position: center top;
+}
+
+/* CSS Variables for ripple effect */
+:root {
+  --color-neutral-300: #d4d4d8;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-500: #737373;
+}
+
+.dark {
+  --color-neutral-300: #404040;
+  --color-neutral-100: #171717;
+  --color-neutral-500: #262626;
+}
