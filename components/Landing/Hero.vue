@@ -16,8 +16,8 @@ import FollowerPointerCard from '~/components/ui/FollowerPointerCard.vue'
             <div
               class="relative rounded-full px-3 py-1 text-sm leading-6 text-gray-600 ring-1 ring-gray-900/10 hover:ring-gray-900/20"
             >
-              Want to catch up with our story?
-              <NuxtLink href="#Stories" class="font-semibold tx-text-primary"
+              Want to learn about our journey?
+              <NuxtLink href="/stories" class="font-semibold tx-text-primary"
                 ><span class="absolute inset-0" aria-hidden="true" />Read more
                 <span aria-hidden="true">&rarr;</span></NuxtLink
               >
@@ -33,10 +33,9 @@ import FollowerPointerCard from '~/components/ui/FollowerPointerCard.vue'
               />
             </h1>
             <p class="mt-6 leading-8 text-gray-600 px-5 lg:px-0"  data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">
-              Keeping a watchful eye on your bank account transactions in real time,
-              paying bills, and controlling your personal wallet have never been this
-              straightforward. Join TransactX and transform the way you handle your
-              finances today!
+              Monitor your bank account transactions in real-time, pay bills seamlessly, 
+              and manage your personal wallet with ease. Join TransactX and revolutionize 
+              the way you handle your finances with our comprehensive financial platform.
             </p>
             <div class="mt-10 flex items-center justify-center lg:justify-start gap-x-6" >
               <NuxtLink href="#appstore">

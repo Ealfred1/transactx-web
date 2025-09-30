@@ -15,7 +15,7 @@
         <div class="space-y-8 lg:grid lg:grid-cols-3 sm:gap-6 xl:gap-10 lg:space-y-0">
           <!-- Pricing Card -->
           <CardSpotlight
-            class="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow"
+            class="pricing-card flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-xl"
             :radius="300"
             color="#3b82f6"
           >
@@ -113,7 +113,7 @@
           </CardSpotlight>
           <!-- Pricing Card -->
           <CardSpotlight
-            class="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow relative"
+            class="pricing-card flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow relative transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-xl"
             :radius="350"
             color="#8b5cf6"
           >
@@ -217,7 +217,7 @@
           </CardSpotlight>
           <!-- Pricing Card -->
           <CardSpotlight
-            class="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow"
+            class="pricing-card flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-xl"
             :radius="300"
             color="#10b981"
           >
@@ -318,6 +318,21 @@
     </section>
   </div>
 </template>
+
+<style scoped>
+.pricing-card {
+  transform-origin: center;
+  will-change: transform;
+}
+
+.pricing-card:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+.pricing-card:hover .pricing-card {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+</style>
 
 <script setup lang="ts">
 import CardSpotlight from '~/components/ui/CardSpotlight.vue'

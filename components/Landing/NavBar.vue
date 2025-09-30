@@ -98,10 +98,10 @@ import { Dialog, DialogPanel } from "@headlessui/vue";
 import { Bars3Icon, XMarkIcon } from "@heroicons/vue/24/outline";
 
 const navigation = [
-  { name: "Features", href: "#Features" },
-  { name: "Stories", href: "#Stories" },
-  { name: "FAQs", href: "#FAQs" },
-  { name: "Pricing", href: "#Pricing" },
+  { name: "Features", href: "/features" },
+  { name: "Stories", href: "/stories" },
+  { name: "FAQs", href: "/faqs" },
+  { name: "Pricing", href: "/pricing" },
 ];
 
 const mobileMenuOpen = ref(false);

@@ -21,13 +21,13 @@
               </h2>
               <ul class="text-gray-600 ">
                 <li class="mb-4">
-                  <NuxtLink href="#Features" class="hover:underline">Features</NuxtLink>
+                  <NuxtLink href="/features" class="hover:underline">Features</NuxtLink>
                 </li>
                 <li class="mb-4">
-                  <NuxtLink href="#Stories" class="hover:underline">Stories</NuxtLink>
+                  <NuxtLink href="/stories" class="hover:underline">Stories</NuxtLink>
                 </li>
                 <li>
-                  <NuxtLink href="#Pricing" class="hover:underline">Pricing</NuxtLink>
+                  <NuxtLink href="/pricing" class="hover:underline">Pricing</NuxtLink>
                 </li>
               </ul>
             </div>
