@@ -2,10 +2,10 @@
   <div class="py-10 sm:py-15 bg-white" id="Features">
     <div class="relative z-20 py-10 lg:py-40 max-w-7xl mx-auto">
       <div class="px-8">
-        <h4 class="text-3xl lg:text-5xl lg:leading-tight max-w-5xl mx-auto text-center tracking-tight font-bold text-black dark:text-white hover:scale-105 transition-transform duration-500" data-aos="fade-up" data-aos-duration="1000">
+        <h4 class="text-3xl lg:text-5xl lg:leading-tight max-w-5xl mx-auto text-center tracking-tight font-bold text-black dark:text-white" data-aos="fade-up" data-aos-duration="1000">
           Packed with powerful features
         </h4>
-        <p class="text-sm lg:text-base max-w-2xl my-4 mx-auto text-neutral-600 text-center font-semibold dark:text-neutral-200 hover:text-neutral-800 dark:hover:text-neutral-100 transition-colors duration-300" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">
+        <p class="text-sm lg:text-base max-w-2xl my-4 mx-auto text-neutral-600 text-center font-semibold dark:text-neutral-200" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">
           From real-time transaction monitoring to secure banking integration, TransactX has everything you need to manage your finances like never before.
         </p>
       </div>

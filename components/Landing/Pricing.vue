@@ -14,8 +14,10 @@
         </div>
         <div class="space-y-8 lg:grid lg:grid-cols-3 sm:gap-6 xl:gap-10 lg:space-y-0">
           <!-- Pricing Card -->
-          <div
+          <CardSpotlight
             class="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow"
+            :radius="300"
+            color="#3b82f6"
           >
             <h3 class="my-4 text-2xl font-semibold">Hydrogen</h3>
             <p class="font-light text-gray-600 text-base">
@@ -108,11 +110,19 @@
                 <span>Transaction Sync: <span class="font-semibold">6 </span>per month</span>
               </li>
             </ul>
-          </div>
+          </CardSpotlight>
           <!-- Pricing Card -->
-          <div
-            class="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow"
+          <CardSpotlight
+            class="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow relative"
+            :radius="350"
+            color="#8b5cf6"
           >
+            <!-- Popular Badge -->
+            <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+              <span class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+                ⭐ Most Popular
+              </span>
+            </div>
             <h3 class="my-4 text-2xl font-semibold">Helium</h3>
             <p class="font-light text-gray-600 text-base">
               Relevant for bigger SMEs, extended and premium support.
@@ -204,10 +214,12 @@
                 <span>Transaction Sync: <span class="font-semibold">6 </span>per month</span>
               </li>
             </ul>
-          </div>
+          </CardSpotlight>
           <!-- Pricing Card -->
-          <div
+          <CardSpotlight
             class="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow"
+            :radius="300"
+            color="#10b981"
           >
             <h3 class="my-4 text-2xl font-semibold">Lithium</h3>
             <p class="font-light text-gray-600 text-base">
@@ -306,3 +318,7 @@
     </section>
   </div>
 </template>
+
+<script setup lang="ts">
+import CardSpotlight from '~/components/ui/CardSpotlight.vue'
+</script>

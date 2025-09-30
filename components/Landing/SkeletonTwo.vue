@@ -4,7 +4,7 @@
       <div
         v-for="(image, idx) in images"
         :key="'images-first-' + idx"
-        class="rounded-xl -mr-4 mt-4 p-1 bg-white dark:bg-neutral-800 dark:border-neutral-700 border border-neutral-100 shrink-0 overflow-hidden hover:scale-110 hover:z-50 transition-all duration-200"
+        class="rounded-xl -mr-4 mt-4 p-1 bg-white dark:bg-neutral-800 dark:border-neutral-700 border border-neutral-100 shrink-0 overflow-hidden"
         :style="{ transform: `rotate(${getRandomRotation()}deg)` }"
       >
         <img
@@ -20,7 +20,7 @@
       <div
         v-for="(image, idx) in images"
         :key="'images-second-' + idx"
-        class="rounded-xl -mr-4 mt-4 p-1 bg-white dark:bg-neutral-800 dark:border-neutral-700 border border-neutral-100 shrink-0 overflow-hidden hover:scale-110 hover:z-50 transition-all duration-200"
+        class="rounded-xl -mr-4 mt-4 p-1 bg-white dark:bg-neutral-800 dark:border-neutral-700 border border-neutral-100 shrink-0 overflow-hidden"
         :style="{ transform: `rotate(${getRandomRotation()}deg)` }"
       >
         <img
