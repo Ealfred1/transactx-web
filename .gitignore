@@ -5,3 +5,12 @@ dist
 .nuxt
 .env
 .idea/
+
+# Auto-added standard ignores for backup
+node_modules/
+.next/
+dist/
+build/
+.cache/
+venv/
+.env*
